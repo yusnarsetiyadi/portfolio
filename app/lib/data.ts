@@ -111,6 +111,28 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "selarashomeid-erp",
+    title: "SelarasHomeId — Web & Mobile ERP",
+    blurb:
+      "Pamulang University capstone built by a three-person team for PT Jangkau Realty Indonesia.",
+    description:
+      "Built as a three-person capstone team, SelarasHomeId brings project and task workflows together with customer and marketing dashboards in a web and mobile platform. It includes task boards, notifications, administrative data management, and dashboard exports, with a Go backend, React web app, and Flutter mobile app.",
+    stack: [
+      "Golang",
+      "React",
+      "Flutter",
+      "ERP",
+      "Task Management",
+      "Analytics",
+    ],
+    links: [
+      { label: "Project site", href: "https://selarashome.my.id" },
+    ],
+    highlight: true,
+    year: "2025",
+    category: "Fullstack",
+  },
+  {
     slug: "eo-bozz",
     title: "EO-Bozz — Event Organizer Marketplace",
     blurb:
@@ -343,10 +365,11 @@ export type Education = {
 export const EDUCATION: Education[] = [
   {
     school: "Pamulang University",
-    program: "Computer Science — Technical Information (Employee Class)",
+    program: "Bachelor of Computer Science (S.Kom.), Informatics Engineering",
     start: "Aug 2021",
-    end: "Present",
-    detail: "6/8 semester · GPA 3.5 / 4.0",
+    end: "Jul 2025",
+    detail:
+      "Graduated Cum Laude (GPA 3.65/4.00) on 18 July 2025. Co-built SelarasHomeId, a web and mobile ERP for PT Jangkau Realty Indonesia using Go, React, and Flutter in a 3-person team.",
   },
   {
     school: "Alterra Academy",

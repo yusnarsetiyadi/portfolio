@@ -17,11 +17,11 @@ import {
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About ${SITE.author.name} — a Backend Engineer from Tangerang specializing in Golang, JavaScript, PostgreSQL, and Clean Architecture. Founder of ILY Code.`,
+  description: `About ${SITE.author.name} — Backend Engineer and Pamulang University Informatics Engineering graduate (S.Kom., 2025, Cum Laude; GPA 3.65/4.00). Founder of ILY Code.`,
   alternates: { canonical: "/about" },
   openGraph: {
     title: `About · ${SITE.name}`,
-    description: `Profile, work experience, education, and certifications of ${SITE.author.name}.`,
+    description: `Profile, work experience, education, and certifications of ${SITE.author.name}, a Cum Laude Informatics Engineering graduate.`,
     url: "/about",
     type: "profile",
   },

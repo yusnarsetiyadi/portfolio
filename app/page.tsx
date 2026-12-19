@@ -113,7 +113,7 @@ export default function HomePage() {
                 { k: "3+", v: "Years shipping Go" },
                 { k: "50+", v: "Schools on IlySchool" },
                 { k: "80%+", v: "Unit test coverage" },
-                { k: "47", v: "Public repos" },
+                { k: "3.65/4.00", v: "Graduated Cum Laude" },
               ].map((s) => (
                 <div key={s.v}>
                   <dt className="font-mono text-3xl font-semibold text-foreground">
@@ -153,7 +153,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Selected work"
             title="Featured projects"
-            description="A few production systems I’ve designed and shipped — from event-organizer marketplaces to lodging APIs."
+            description="A selection of systems I've helped build — from a web and mobile ERP capstone to production marketplace APIs."
           />
           <Reveal delay={0.1}>
             <Link
